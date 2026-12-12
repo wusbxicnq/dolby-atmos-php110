@@ -1,0 +1,7 @@
+# 默认空。每行一条规则，格式：
+#   allow scontext tcontext tclass permission
+#
+# 先看 logcat / dmesg 里真实出现的 avc denied，再照着写，不要凭猜添加。
+# 示例（取消注释前先确认目标类型存在）：
+# allow audioserver dolby_data_file dir { search }
+# allow audioserver dolby_data_file file { read open getattr }

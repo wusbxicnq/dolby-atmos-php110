@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  模板：只写 library 和 effect 两组条目，由 tools/merge_audio_effects.py
+  合并进你当前 ROM 的 audio_effects.xml。
+
+  必须改的地方：
+    * library 的 name / path 要与实际的 .so 文件名一致
+    * effect 的 uuid 必须是素材自带的真实 UUID，全 0 会被脚本拒绝
+-->
+<audio_effects_conf>
+    <libraries>
+        <library name="dolby" path="libdolbyeffect.so"/>
+    </libraries>
+    <effects>
+        <!-- 常见命名：dolby_dax / dax3 / dolby_atmos，按素材实际情况改 -->
+        <effect name="dolby_dax" library="dolby"
+                uuid="00000000-0000-0000-0000-000000000000"/>
+    </effects>
+</audio_effects_conf>

@@ -1,0 +1,6 @@
+id=dolby_atmos_php110
+name=Dolby Atmos Injector (Ace 2V skeleton)
+version=v0.1-skeleton
+versionCode=1
+author=wusbxicnq
+description=OnePlus Ace 2V (PHP110/MT6983, ColorOS 13) 的 Dolby 音效注入骨架。默认不启用，不含任何闭源文件；需自备 Dolby 的 so/apk 并生成 audio_effects.xml 后才会生效。
